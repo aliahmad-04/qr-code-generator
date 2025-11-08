@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+body {
+    background-color: #000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#mainContainer {
+height: 100vh;
+width: 100vw;
+background: url(Images/qrBg.jpg) no-repeat center center/cover;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.sidebar, .homeContainer {
+   width: 50%;
+   display: flex;
+    justify-content: center;
+   align-items: center;
+}
+.sidebar img {
+    width: 15%;
+    margin: 0 20px;
+}   
+.sidebar .textContainer h1, p{
+    margin-bottom: 5px;
+} 
+.home{
+    height: 200px;
+    width: 50%;
+    background-color: #fff;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1) ;
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#qrInput {
+    width: 80%;
+    height: 40px;
+    border: 2px solid #000;
+    border-radius: 5px;
+    padding: 7px;
+    font-size: 16px;
+    margin: 15px 0 25px;
+}
+#generateBtn, #downloadBtn, #closeBtn {
+    width: 85%;
+    height: 35px;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+}
+#generateBtn:hover, #downloadBtn:hover, #closeBtn:hover {
+    background-color: #333;
+    transform: scale(1.05);
+}
+#qrPopup {
+   height: 450px;
+    width: 300px;
+    background-color: #000;
+    position: absolute;
+    bottom: 60%;
+    box-shadow: 0 5px 15px #212121;
+    border-radius: 10px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;    
+    align-items: center;
+    opacity: 0;
+    transform: scale(0.5);
+    transition: transform 0.3s ease-in-out, opacity 0.3s, bottom 0.3s ease-in-out;
+}
+#qrPopup.show{
+    transform: scale(1);
+    opacity: 1;
+    bottom: 15%;
+}
+#qrPopup h2{
+    color: #fff;
+    margin-bottom: 15px;
+}
+#downloadBtn{
+    width: 70%;
+    background-color: #fff;
+    color: #000;
+    margin: 3px 0;
+
+}
+#closeBtn{
+    width: 70%;
+    border: 1px solid #fff;
+    margin: 3px 0;
+}
+#downloadBtn:hover{
+    background-color: #e0e0e0;
+}
+/* #closeBtn:hover{
+    background-color: #333;
+    color: #fff;
+} */
+#qrImg{
+    width: 70%;
+    border: 8px solid #fff;
+    border-radius: 8px;
+    margin: 20px 0 25px;
+}
+#mainContainer.blur{
+    filter: blur(5px);
+    transition: filter 0.3s ease-in-out;
+}
